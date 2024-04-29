@@ -1,20 +1,21 @@
-PASOS de Instalacion
+Pasos de Instalacion Dev
 
-Tener instalado python en su version 3.8 de preferencia (o posterior) 
+1. Tener instalado python en su version 3.8 de preferencia (o posterior) 
 
-![imagen](https://github.com/gusugus/GestionConfiguracion2024S1/assets/5783772/3d6df1f7-0d70-4ae1-b113-72b94095666f)
+![imagen](https://github.com/gusugus/GestionConfiguracion2024S1/assets/5783772/445a733b-1386-4edd-8131-2f4115149052)
 
+2. Instalar las dependencias (en la carpeta "instalacion" ejecutar): 
 
-Instalar las dependencias (O sea ejecutar en la carpeta "instalacion" lo siguiente (en un cmd): 
-
-     python -m pip install -r requirements.txt**)
+    python -m pip install -r requirements.txt
 
 ![imagen](https://github.com/gusugus/GestionConfiguracion2024S1/assets/5783772/eb1582bd-e582-437c-ad2c-0719d1cc43f4)
 
-En un cmd ir a la carpeta "proyecto", y ejecutar: python app.py
+3. En la carpeta "proyecto" en una Terminal, ejecutar: 
 
-Ir al navegador a la url
+    python app.py
 
-     http://127.0.0.1:5000/
+4. Ir al navegador a la url
+
+    http://127.0.0.1:5000/
 
 ![imagen](https://github.com/gusugus/GestionConfiguracion2024S1/assets/5783772/afc53480-6e39-49ce-8d90-dd351f32cca8)
